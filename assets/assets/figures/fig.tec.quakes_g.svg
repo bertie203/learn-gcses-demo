@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="Atkinson Hyperlegible, Arial, sans-serif" role="img" aria-label="A bar chart of deaths, with a table, for six fictional earthquakes. F: high income, magnitude 6.8, 40 deaths, GDP per capita US$61,000. G: low income, magnitude 6.9, 3,100 deaths, GDP per capita US$950. H: emerging (NEE), magnitude 7.0, 480 deaths, GDP per capita US$12,500. J: low income, magnitude 6.7, 1,800 deaths, GDP per capita US$1,600. K: high income, magnitude 7.1, 95 deaths, GDP per capita US$39,000. L: emerging (NEE), magnitude 6.8, 220 deaths, GDP per capita US$18,000.">
+<rect width="720" height="420" fill="white"/>
+<line x1="70" x2="650" y1="350.0" y2="350.0" stroke="#d9dce3"/>
+<text x="62.0" y="354.0" font-size="12" text-anchor="end" font-weight="normal" fill="#1d2433">0</text>
+<line x1="70" x2="650" y1="267.5" y2="267.5" stroke="#d9dce3"/>
+<text x="62.0" y="271.5" font-size="12" text-anchor="end" font-weight="normal" fill="#1d2433">1,000</text>
+<line x1="70" x2="650" y1="185.0" y2="185.0" stroke="#d9dce3"/>
+<text x="62.0" y="189.0" font-size="12" text-anchor="end" font-weight="normal" fill="#1d2433">2,000</text>
+<line x1="70" x2="650" y1="102.5" y2="102.5" stroke="#d9dce3"/>
+<text x="62.0" y="106.5" font-size="12" text-anchor="end" font-weight="normal" fill="#1d2433">3,000</text>
+<line x1="70" x2="650" y1="20.0" y2="20.0" stroke="#d9dce3"/>
+<text x="62.0" y="24.0" font-size="12" text-anchor="end" font-weight="normal" fill="#1d2433">4,000</text>
+<text x="18.0" y="185.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1d2433" transform="rotate(-90 18 185.0)">Deaths</text>
+<rect x="89.3" y="346.7" width="58.0" height="3.3" fill="#2f6fdf"/>
+<rect x="186.0" y="94.2" width="58.0" height="255.8" fill="#2f6fdf"/>
+<rect x="282.7" y="310.4" width="58.0" height="39.6" fill="#2f6fdf"/>
+<rect x="379.3" y="201.5" width="58.0" height="148.5" fill="#2f6fdf"/>
+<rect x="476.0" y="342.2" width="58.0" height="7.8" fill="#2f6fdf"/>
+<rect x="572.7" y="331.9" width="58.0" height="18.1" fill="#2f6fdf"/>
+<text x="118.3" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">F</text>
+<text x="215.0" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">G</text>
+<text x="311.7" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">H</text>
+<text x="408.3" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">J</text>
+<text x="505.0" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">K</text>
+<text x="601.7" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">L</text>
+<line x1="70" x2="650" y1="350" y2="350" stroke="#1d2433"/>
+<text x="360.0" y="408.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1d2433">Earthquake</text>
+</svg>

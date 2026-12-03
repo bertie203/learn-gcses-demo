@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="Atkinson Hyperlegible, Arial, sans-serif" role="img" aria-label="A chart for each month from January to December, with bars for the average number of tropical storms forming and a line for average sea surface temperature. January: 28.3°C, 2.9 storms. February: 28.7°C, 3.4 storms. March: 28.4°C, 2.6 storms. April: 27.6°C, 1.1 storms. May: 26.7°C, 0.3 storms. June: 25.9°C, 0.0 storms. July: 25.3°C, 0.0 storms. August: 25.0°C, 0.0 storms. September: 25.2°C, 0.0 storms. October: 25.8°C, 0.1 storms. November: 26.6°C, 0.5 storms. December: 27.5°C, 1.6 storms.">
+<rect width="720" height="420" fill="white"/>
+<line x1="70" x2="650" y1="350.0" y2="350.0" stroke="#d9dce3"/>
+<text x="62.0" y="354.0" font-size="12" text-anchor="end" font-weight="normal" fill="#1d2433">0</text>
+<line x1="70" x2="650" y1="267.5" y2="267.5" stroke="#d9dce3"/>
+<text x="62.0" y="271.5" font-size="12" text-anchor="end" font-weight="normal" fill="#1d2433">1</text>
+<line x1="70" x2="650" y1="185.0" y2="185.0" stroke="#d9dce3"/>
+<text x="62.0" y="189.0" font-size="12" text-anchor="end" font-weight="normal" fill="#1d2433">2</text>
+<line x1="70" x2="650" y1="102.5" y2="102.5" stroke="#d9dce3"/>
+<text x="62.0" y="106.5" font-size="12" text-anchor="end" font-weight="normal" fill="#1d2433">3</text>
+<line x1="70" x2="650" y1="20.0" y2="20.0" stroke="#d9dce3"/>
+<text x="62.0" y="24.0" font-size="12" text-anchor="end" font-weight="normal" fill="#1d2433">4</text>
+<text x="18.0" y="185.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1d2433" transform="rotate(-90 18 185.0)">Storms forming</text>
+<text x="658.0" y="354.0" font-size="12" text-anchor="start" font-weight="normal" fill="#e0562b">24</text>
+<text x="658.0" y="299.0" font-size="12" text-anchor="start" font-weight="normal" fill="#e0562b">25</text>
+<text x="658.0" y="244.0" font-size="12" text-anchor="start" font-weight="normal" fill="#e0562b">26</text>
+<text x="658.0" y="189.0" font-size="12" text-anchor="start" font-weight="normal" fill="#e0562b">27</text>
+<text x="658.0" y="134.0" font-size="12" text-anchor="start" font-weight="normal" fill="#e0562b">28</text>
+<text x="658.0" y="79.0" font-size="12" text-anchor="start" font-weight="normal" fill="#e0562b">29</text>
+<text x="658.0" y="24.0" font-size="12" text-anchor="start" font-weight="normal" fill="#e0562b">30</text>
+<text x="704.0" y="185.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#e0562b" transform="rotate(90 704 185.0)">Sea surface temperature (°C)</text>
+<rect x="79.7" y="110.8" width="29.0" height="239.2" fill="#2f6fdf"/>
+<rect x="128.0" y="69.5" width="29.0" height="280.5" fill="#2f6fdf"/>
+<rect x="176.3" y="135.5" width="29.0" height="214.5" fill="#2f6fdf"/>
+<rect x="224.7" y="259.2" width="29.0" height="90.8" fill="#2f6fdf"/>
+<rect x="273.0" y="325.2" width="29.0" height="24.8" fill="#2f6fdf"/>
+<rect x="321.3" y="350.0" width="29.0" height="0.0" fill="#2f6fdf"/>
+<rect x="369.7" y="350.0" width="29.0" height="0.0" fill="#2f6fdf"/>
+<rect x="418.0" y="350.0" width="29.0" height="0.0" fill="#2f6fdf"/>
+<rect x="466.3" y="350.0" width="29.0" height="0.0" fill="#2f6fdf"/>
+<rect x="514.7" y="341.8" width="29.0" height="8.2" fill="#2f6fdf"/>
+<rect x="563.0" y="308.8" width="29.0" height="41.2" fill="#2f6fdf"/>
+<rect x="611.3" y="218.0" width="29.0" height="132.0" fill="#2f6fdf"/>
+<polyline points="94.2,113.5 142.5,91.5 190.8,108.0 239.2,152.0 287.5,201.5 335.8,245.5 384.2,278.5 432.5,295.0 480.8,284.0 529.2,251.0 577.5,207.0 625.8,157.5" fill="none" stroke="#e0562b" stroke-width="3"/>
+<circle cx="94.2" cy="113.5" r="4" fill="#e0562b"/>
+<circle cx="142.5" cy="91.5" r="4" fill="#e0562b"/>
+<circle cx="190.8" cy="108.0" r="4" fill="#e0562b"/>
+<circle cx="239.2" cy="152.0" r="4" fill="#e0562b"/>
+<circle cx="287.5" cy="201.5" r="4" fill="#e0562b"/>
+<circle cx="335.8" cy="245.5" r="4" fill="#e0562b"/>
+<circle cx="384.2" cy="278.5" r="4" fill="#e0562b"/>
+<circle cx="432.5" cy="295.0" r="4" fill="#e0562b"/>
+<circle cx="480.8" cy="284.0" r="4" fill="#e0562b"/>
+<circle cx="529.2" cy="251.0" r="4" fill="#e0562b"/>
+<circle cx="577.5" cy="207.0" r="4" fill="#e0562b"/>
+<circle cx="625.8" cy="157.5" r="4" fill="#e0562b"/>
+<text x="94.2" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">Jan</text>
+<text x="142.5" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">Feb</text>
+<text x="190.8" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">Mar</text>
+<text x="239.2" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">Apr</text>
+<text x="287.5" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">May</text>
+<text x="335.8" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">Jun</text>
+<text x="384.2" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">Jul</text>
+<text x="432.5" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">Aug</text>
+<text x="480.8" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">Sep</text>
+<text x="529.2" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">Oct</text>
+<text x="577.5" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">Nov</text>
+<text x="625.8" y="368.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1d2433">Dec</text>
+<line x1="70" x2="650" y1="350" y2="350" stroke="#1d2433"/>
+<text x="360.0" y="408.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1d2433">Month</text>
+</svg>
